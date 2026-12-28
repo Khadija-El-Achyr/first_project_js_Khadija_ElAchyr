@@ -60,10 +60,25 @@ while (true) {
                 log_password = prompt("ENTER UR PASSWORD FOR LOG IN")
             }
             if (log_email === obj1[i] || log_password === obj2[i]) {
-                alert("WELCOME TO UR ACCOUNT Mr/Ms " + nom)
-                
+                alert("WELCOME TO UR ACCOUNT Mr/Ms " + nom)   
             }
         }
 
+    } else if (x == 3) {
+        let his_email = prompt("ENTER UR EMAIL")
+        for (let index = 0; index < obj1.length; index++) {
+            while (his_email !== obj1[index]) {
+            alert("INVALID EMAIL")
+            his_email = prompt("ENTER UR EMAIL")
+        }    
+        }
+        let new_password = prompt("ENTER UR NEW PASSWORD")
+        while (new_password.includes(" ") || new_password == "" || new_password.length < 7 || !/[@#\-+*\/]/.test(new_password)) {
+            alert("INVALID PASSWORD")
+            new_password = prompt("ENTER UR PASSWORD")
+        }
+        for (let e = 0; e < obj2.length; e++) {
+            password[e] == new_password    
+        }
     }
 }
